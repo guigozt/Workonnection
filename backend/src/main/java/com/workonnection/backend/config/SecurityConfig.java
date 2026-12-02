@@ -65,6 +65,9 @@ public class SecurityConfig {
 
         configuration.setAllowedOriginPatterns(List.of(
                 "http://localhost:5173",
+                "http://localhost",
+                "https://localhost",
+                "capacitador://localhost",
                 "http://192.168.*.*",
                 "https://*.ngrok.io",
                 "https://workonnection-frontend.vercel.app",
