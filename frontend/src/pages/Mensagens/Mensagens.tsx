@@ -237,7 +237,7 @@ export const Mensagens: React.FC = () => {
               ========================================= */}
           <section
             className={`${styles.painelChat} ${
-              !mostrarConversaMobile && !contatoSelecionado ? styles.esconderMobile : ''
+              !(mostrarConversaMobile && contatoSelecionado) ? styles.esconderMobile : ''
             }`}
           >
             {contatoSelecionado ? (

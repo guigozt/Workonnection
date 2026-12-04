@@ -252,3 +252,19 @@
 .btnVerCandidatos:hover {
   background-color: #1d4ed8;
 }
+
+@media (max-width: 600px) {
+  .vagaCard {
+    padding: 0.9rem 1rem;
+  }
+
+  .cargo {
+    font-size: 1.05rem;
+  }
+
+  .detalhes {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 0.65rem 0.75rem;
+  }
+}
